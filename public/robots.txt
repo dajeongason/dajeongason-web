@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dajeongason.com/sitemap-index.xml
